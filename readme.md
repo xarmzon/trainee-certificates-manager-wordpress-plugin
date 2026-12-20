@@ -22,31 +22,35 @@ The plugin allows administrators to register trainees, assign one or more course
 
 # Plugin Folder Structure
 
-trainee-certificates-manager
-│
-├── trainee-certificates-manager.php
-│
-├── core
-│ ├── ajax-verify.php
-│ └── pdf-generator.php
-│
-├── certificates
-│ └── certificate-template.php
-│
-├── shortcodes
-│ └── shortcode.php
-│
-├── utils
-│ └── qr-generator.php
-│
-├── assets
-│ ├── js
-│ │ └── verify.js
-│ └── css
-│ └── style.css
-│
-└── vendor
-└── dompdf
+```text
+trainee-certificates-manager/
+├── trainee-certificates-manager.php   # Main plugin file
+├── admin/                             # WordPress admin screens
+│   ├── admin-columns.php              # Extra columns in the trainee list
+│   ├── admin-filter.php               # Certificate number filter
+│   ├── admin-search.php               # Trainee search
+│   ├── csv-export.php                 # Export page
+│   ├── csv-import.php                 # Import page
+│   ├── meta-box.php                   # Training details form
+│   └── post-type.php                  # Trainee post type
+├── assets/                            # Logo, signature and certificate background
+├── certificates/
+│   ├── certificate-template.php       # Certificate layout for the PDF
+│   └── test/                          # Sample certificate page
+├── core/
+│   ├── ajax-verify.php                # Certificate search
+│   └── pdf-generator.php              # PDF creation
+├── elementor/
+│   └── verify-widget.php              # Elementor verification widget
+├── public/                            # Public verification page
+│   ├── shortcode.php
+│   ├── verify.css
+│   └── verify.js
+├── utils/
+│   └── qr-generator.php               # QR code link
+└── vendor/
+    └── dompdf/                        # PDF library
+```
 
 ---
 
